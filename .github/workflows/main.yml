@@ -56,12 +56,6 @@ jobs:
           export PATH=$PATH:${{ runner.temp }}/arm-none-eabi/bin
           uv run make -j `nproc` submodules
 
-    - name: Download softdevice
-      id:   download-softdevice
-      run:  |
-          export PATH=$PATH:${{ runner.temp }}/arm-none-eabi/bin
-          uv run make -j `nproc` softdevice
-
     - name: Build wasp-os binary distribution
       id:   binary-distribution
       run:  |
